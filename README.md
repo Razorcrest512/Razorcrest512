@@ -1,4 +1,4 @@
-## Hi there 👋
+## these are random projects
 
 <!--
 **Razorcrest512/Razorcrest512** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
